@@ -1,0 +1,1 @@
+This page shows the choices type, what each property does and what it expects.
